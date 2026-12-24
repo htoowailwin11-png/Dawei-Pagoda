@@ -1,0 +1,20 @@
+{
+  "name": "ထားဝယ် ဘုရားဖူးလမ်းညွှန် - ရွှေတောင်စားနှင့် ရှင်ကိုးရှင်",
+  "short_name": "ထားဝယ်ဘုရားဖူး",
+  "description": "တနင်္သာရီတိုင်းဒေသကြီး၊ ထားဝယ်ခရိုင် ရွှေတောင်စားဘုရားကြီးနှင့် ရှင်ကိုးရှင် ဘုရားဖူးလမ်းညွှန်",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2A0E16",
+  "theme_color": "#4A1824",
+  "lang": "my",
+  "icons": [
+    {
+      "src": "./tanintharyi_pagodas_logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
